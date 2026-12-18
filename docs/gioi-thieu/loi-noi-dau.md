@@ -44,6 +44,6 @@ Sách gồm 40 chương chia thành 9 phần lý thuyết, cộng 5 dự án th�
 
 ## Về phiên bản và đóng góp
 
-Đây là phiên bản đầu tiên (2026) của một dự án mở, sẽ tiếp tục được cộng đồng hoàn thiện. Chắc chắn còn những chỗ sai sót, thiếu sót hoặc diễn đạt chưa tốt. Nếu phát hiện, xin bạn mở *issue* hoặc gửi *pull request* trên [GitHub](https://github.com/tuandung222/tts-books-2026) — mỗi đóng góp nhỏ đều giúp hàng nghìn người học sau.
+Đây là phiên bản đầu tiên (2026) của một dự án mở, sẽ tiếp tục được cộng đồng hoàn thiện. Chắc chắn còn những chỗ sai sót, thiếu sót hoặc diễn đạt chưa tốt. Nếu phát hiện, xin bạn mở *issue* hoặc gửi *pull request* trên [GitHub](https://github.com/tuandung222/tts-textbook-vi) — mỗi đóng góp nhỏ đều giúp hàng nghìn người học sau.
 
 Chúc bạn học tập hiệu quả, và mong sớm được nghe giọng nói tiếng Việt do chính bạn xây dựng!

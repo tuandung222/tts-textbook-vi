@@ -1,12 +1,12 @@
 # Giáo trình Tổng hợp tiếng nói (Text-to-Speech) 2026
 
-[![Build & Deploy](https://github.com/tuandung222/tts-books-2026/actions/workflows/deploy.yml/badge.svg)](https://github.com/tuandung222/tts-books-2026/actions/workflows/deploy.yml)
+[![Build & Deploy](https://github.com/tuandung222/tts-textbook-vi/actions/workflows/deploy.yml/badge.svg)](https://github.com/tuandung222/tts-textbook-vi/actions/workflows/deploy.yml)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE)
 [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE-CODE)
 
 **Giáo trình mở bằng tiếng Việt về Text-to-Speech — từ nền tảng học sâu đến làm chủ các hệ thống TTS hiện đại.**
 
-📖 **Đọc trực tuyến:** <https://tuandung222.github.io/tts-books-2026/>
+📖 **Đọc trực tuyến:** <https://tuandung222.github.io/tts-textbook-vi/>
 
 ## Nội dung
 

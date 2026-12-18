@@ -4,7 +4,7 @@ Cảm ơn bạn đã quan tâm tới giáo trình! Đây là dự án cộng đ�
 
 ## Bạn có thể đóng góp gì?
 
-- **Báo lỗi**: sai công thức, sai kiến thức, lỗi chính tả, liên kết hỏng, mã không chạy → mở [issue](https://github.com/tuandung222/tts-books-2026/issues), ghi rõ chương, mục và nội dung đề xuất sửa.
+- **Báo lỗi**: sai công thức, sai kiến thức, lỗi chính tả, liên kết hỏng, mã không chạy → mở [issue](https://github.com/tuandung222/tts-textbook-vi/issues), ghi rõ chương, mục và nội dung đề xuất sửa.
 - **Sửa nhanh**: bấm biểu tượng ✏️ ở đầu mỗi trang trên site để sửa trực tiếp trên GitHub và gửi pull request.
 - **Bổ sung nội dung**: ví dụ tiếng Việt, bài tập, lời giải, hình minh họa, cập nhật mô hình mới. Với thay đổi lớn (thêm mục, viết lại chương), hãy mở issue thảo luận trước.
 - **Mã nguồn dự án** trong `code/`: sửa lỗi, thêm kiểm thử, hỗ trợ phương ngữ, v.v.

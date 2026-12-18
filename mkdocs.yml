@@ -1,9 +1,9 @@
 site_name: "Giáo trình TTS 2026"
 site_description: "Giáo trình tiếng Việt về Tổng hợp tiếng nói (Text-to-Speech): từ nền tảng học sâu đến làm chủ các hệ thống TTS hiện đại."
-site_author: "Cộng đồng đóng góp tts-books-2026"
-site_url: https://tuandung222.github.io/tts-books-2026/
-repo_url: https://github.com/tuandung222/tts-books-2026
-repo_name: tuandung222/tts-books-2026
+site_author: "Cộng đồng đóng góp tts-textbook-vi"
+site_url: https://tuandung222.github.io/tts-textbook-vi/
+repo_url: https://github.com/tuandung222/tts-textbook-vi
+repo_name: tuandung222/tts-textbook-vi
 edit_uri: edit/main/docs/
 copyright: "Nội dung phát hành theo giấy phép CC BY-SA 4.0 · Mã nguồn minh họa theo giấy phép MIT"
 
@@ -107,7 +107,7 @@ extra_css:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/tuandung222/tts-books-2026
+      link: https://github.com/tuandung222/tts-textbook-vi
 
 nav:
   - "Trang chủ":

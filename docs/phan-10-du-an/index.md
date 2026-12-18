@@ -1,6 +1,6 @@
 # Phần X. Dự án thực hành
 
-Năm dự án dưới đây đưa bạn từ một frontend tiếng Việt tới một dịch vụ TTS streaming hoàn chỉnh. Mã nguồn nằm trong thư mục [`code/`](https://github.com/tuandung222/tts-books-2026/tree/main/code) của kho mã, có kiểm thử tự động chạy trên CPU.
+Năm dự án dưới đây đưa bạn từ một frontend tiếng Việt tới một dịch vụ TTS streaming hoàn chỉnh. Mã nguồn nằm trong thư mục [`code/`](https://github.com/tuandung222/tts-textbook-vi/tree/main/code) của kho mã, có kiểm thử tự động chạy trên CPU.
 
 | Dự án | Bạn sẽ xây dựng | Kiến thức cần có |
 |---|---|---|
@@ -13,8 +13,8 @@ Năm dự án dưới đây đưa bạn từ một frontend tiếng Việt tới
 ## Chạy mã nguồn
 
 ```bash
-git clone https://github.com/tuandung222/tts-books-2026.git
-cd tts-books-2026/code
+git clone https://github.com/tuandung222/tts-textbook-vi.git
+cd tts-textbook-vi/code
 pip install -r requirements.txt
 python -m pytest -q
 ```

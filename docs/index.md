@@ -56,7 +56,7 @@ Ký hiệu toán học dùng chung được liệt kê ở trang [Ký hiệu](gi
 
 ## Đóng góp
 
-Đây là dự án cộng đồng. Mọi góp ý — sửa lỗi chính tả, chỉnh công thức, bổ sung ví dụ tiếng Việt, viết thêm bài tập — đều quý giá. Xem [Quy ước biên soạn](gioi-thieu/quy-uoc-bien-soan.md) và mở *issue* hoặc *pull request* tại [kho mã GitHub](https://github.com/tuandung222/tts-books-2026).
+Đây là dự án cộng đồng. Mọi góp ý — sửa lỗi chính tả, chỉnh công thức, bổ sung ví dụ tiếng Việt, viết thêm bài tập — đều quý giá. Xem [Quy ước biên soạn](gioi-thieu/quy-uoc-bien-soan.md) và mở *issue* hoặc *pull request* tại [kho mã GitHub](https://github.com/tuandung222/tts-textbook-vi).
 
 !!! info "Giấy phép"
     Nội dung giáo trình phát hành theo giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.vi); mã nguồn minh họa theo giấy phép MIT. Bạn được tự do chia sẻ, chỉnh sửa, dùng để giảng dạy — kể cả thương mại — miễn là ghi nguồn và chia sẻ lại theo cùng giấy phép.
